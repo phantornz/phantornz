@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=M-OO5&label=LIVES+USED&color=9FB4B4&style=flat" alt="Profile views"/>
-  <img alt="followers" title="Follow me on Github" src="https://img.shields.io/github/followers/hauntedlyghosts?color=544C4E&style=flat&abbreviated=false&label=THE+POSSESSED"/>
+  <img alt="followers" title="Follow me on Github" src="https://img.shields.io/github/followers/phantornz?color=544C4E&style=flat&abbreviated=false&label=THE+POSSESSED"/>
 </p>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fredoka+One&size=18&pause=1000&color=9FB4B4&center=true&width=435&lines=%22+Have+you+come+up+with+a+plan+?+%22;%22+.+.+.+%22;%22+Welcome+back%2C+don't+disappoint+me+again.+%22" alt="Typing SVG" />
