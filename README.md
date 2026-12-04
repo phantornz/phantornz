@@ -15,4 +15,11 @@
   <img alt="followers" title="Follow me on Github" src="https://img.shields.io/github/followers/phantornz?color=544C4E&style=flat&abbreviated=false&label=THE+POSSESSED"/>
 </p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fredoka+One&size=18&pause=1000&color=9FB4B4&center=true&width=435&lines=%22+Have+you+come+up+with+a+plan+?+%22;%22+.+.+.+%22;%22+Welcome+back%2C+don't+disappoint+me+again.+%22" alt="Typing SVG" />
+<img href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fredoka+One&size=18&pause=1000&color=9FB4B4&center=true&width=435&lines=%22+Have+you+come+up+with+a+plan+?+%22;%22+.+.+.+%22;%22+Welcome+back%2C+don't+disappoint+me+again.+%22" alt="Typing SVG" />
+
+<p align="left">
+<img href="https://colormytree.me/2026/01M902X2Y0MXFAAX6KAVWJ35HS" height="175" alt="colormytree" src="https://github.com/user-attachments/assets/6b34d6b9-b6d5-4282-998d-a151533f7024" />
+</p>
+<p align="right">
+<img href="https://ghostwalker.atabook.org/" height="175" alt="atabook" src="https://github.com/user-attachments/assets/0fe38523-c7a4-4ce7-9550-20b0780c8443" />
+</p>
