@@ -19,7 +19,5 @@
 
 <p align="left">
 <a href="https://colormytree.me/2026/01M902X2Y0MXFAAX6KAVWJ35HS"><img height="175" alt="colormytree" src="https://github.com/user-attachments/assets/6b34d6b9-b6d5-4282-998d-a151533f7024" /></a>
-</p>
-<p align="right">
-<a href="https://ghostwalker.atabook.org/"><img height="175" alt="atabook" src="https://github.com/user-attachments/assets/0fe38523-c7a4-4ce7-9550-20b0780c8443" /></a>
+<a href="https://ghostwalker.atabook.org/"><img height="175" alt="atabook" align="right" src="https://github.com/user-attachments/assets/0fe38523-c7a4-4ce7-9550-20b0780c8443" /></a>
 </p>
