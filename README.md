@@ -1,6 +1,7 @@
 <table>
   <tr>
-    <TD> <p align="center">
+    <TD>
+      <p align="center">
 <img height="500" alt="ghostwalker" src="https://github.com/user-attachments/assets/34d66c69-9df6-4668-a83c-56781dd57ab4" />
     </p>
   </tr>
